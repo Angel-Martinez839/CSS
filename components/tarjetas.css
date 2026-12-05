@@ -44,13 +44,14 @@ main{
   font-size: var(--font-size);
 }
 
-
 .card {
-  margin: 20px;
-  
+  background-color: var(--color-secundario);
+  border-radius: 20px;
+  padding: var(--padding);
+  margin: var(--espaciado-medio);
 }
-
-.card {
-  margin: 20px;
-  
+.card__descripcion {
+  color: var(--color-primario);
+  font-size: var(--font-size);
+  margin: var(--espaciado-medio);
 }

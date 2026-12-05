@@ -1,0 +1,19 @@
+.footer {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: var(--padding);
+  background-color: var(--color-footer);
+}
+
+.footer__list {
+  display: flex;
+  gap: var(--espaciado-medio);
+  list-style: none;
+}
+
+.footer__link {
+  color: var(--color-cuaternario);
+  font-size: var(--font-size);
+  text-decoration: none;
+}

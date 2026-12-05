@@ -1,0 +1,21 @@
+.aside {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-grande);
+  width: 240px;
+  padding: var(--padding);
+  background-color: var(--color-quintario);
+}
+
+.aside__list {
+  display: flex;
+  flex-direction: column;
+  gap: var(--espaciado-medio);
+  list-style: none;
+  margin-top: var(--espaciado-medio);
+}
+
+.aside__link {
+  text-decoration: none;
+  color: var(--color-cuaternario);
+}

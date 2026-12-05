@@ -1,46 +1,35 @@
-@import url('https://fonts.googleapis.com/css2?family=Redaction+50:ital,wght@0,400;0,700;1,400&display=swap');
-@import url(componets/buttons.css);
-@import url(componets/tarjetas.css);
+@import url('https://googleapis.com');
 
-:root{
-  --color-primario:rgb(85, 197, 228);
+@import url('layout/global.css');
+@import url('layout/header.css');
+@import url('layout/aside.css');
+@import url('layout/footer.css');
+
+@import url('components/tarjetas.css');
+@import url('components/buttons.css');
+
+:root {
+  --color-primario: rgb(85, 197, 228);
   --color-secundario: rgb(4, 114, 19);
-  --color-terciario:rgb(32, 15, 216);
-  --color-cuaternario:rgb(9, 3, 3);
-  --color-quintario:rgb(223, 212, 156);
-  --font-size:30px;
-  --padding:17px;
+  --color-terciario: rgb(32, 15, 216);
+  --color-cuaternario: rgb(9, 3, 3);
+  --color-quintario: rgb(223, 212, 156);
+  --color-footer: rgb(108, 224, 180);
 
+  --font-size: 30px;
+  --padding: 17px;
+  --espaciado-medio: 16px;
+  --espaciado-grande: 32px;
 }
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
 body {
-  font-family: sans-serif;
-  color: var(--color-quintario);
+  font-family: "Redaction 50", serif;
   font-size: 15px;
-  font-family: "Redaction 50", serif;
-  font-weight: 400;
-  font-style: normal;
-  font-family: "Redaction 50", serif;
-  font-weight: 700;
-  font-style: normal;
-  font-family: "Redaction 50", serif;
-  font-weight: 400;
-  font-style: italic;
-
-
-}
-
-
-footer ul li a {
   color: var(--color-cuaternario);
-  font-size: var(--font-size);
-
 }
-
-
-
-footer{
-  background-color: rgb(108, 224, 180);
-
-
-}
-
