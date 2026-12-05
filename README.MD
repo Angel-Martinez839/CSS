@@ -8,3 +8,14 @@
 
 3. **Tarjetas resistentes al contenido dinámico (BEM + Variables + Flexbox):** 
    La metodología BEM aisló las responsabilidades de cada bloque de la tarjeta, mientras que las Custom Properties estandarizaron los espaciados internos. Al usar `flex-direction: column` y asignar `flex-grow: 1` al cuerpo de texto (`.card__body`), este actúa como un resorte elástico: si un producto tiene una descripción corta y otro una larga, el botón de compra (`.card__button`) siempre queda alineado milimétricamente en el borde inferior.
+## Hallazgos: Grid CSS Avanzado
+
+1. **¿Por qué usar `grid-template-areas` hace que el código sea más legible para un humano?**
+   Porque permite "dibujar" visualmente la distribución de la página directamente en el código usando nombres semánticos (como `header`, `sidebar`, `contenido` y `footer`). Esto facilita entender la estructura completa del proyecto de un solo vistazo sin tener que calcular números de filas o columnas.
+
+2. **¿Qué magia matemática ocurre cuando combinas `auto-fit` con `minmax()` en una galería?**
+   `minmax(280px, 1fr)` define que cada tarjeta mida como mínimo `280px` y pueda estirarse (`1fr`) si sobra espacio. Al combinarlo con `auto-fit`, el navegador calcula automáticamente cuántas columnas caben en el ancho actual de la pantalla y reparte cualquier espacio sobrante de forma equitativa entre las tarjetas visibles, creando un diseño responsivo sin necesidad de escribir *Media Queries*.
+
+3. **¿Cuál es la regla de oro moderna para decidir cuándo usar Grid y cuándo usar Flexbox?**
+   * **CSS Grid** se usa para la **macro-arquitectura** o estructura general bidimensional (controlar filas y columnas al mismo tiempo, como el layout principal o el catálogo).
+   * **Flexbox** se usa para los **micro-layouts** unidimensionales (alinear elementos internos en una sola fila o columna, como los enlaces del menú o el botón al fondo de cada tarjeta).

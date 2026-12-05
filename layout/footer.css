@@ -1,19 +1,31 @@
 .footer {
-  display: flex;
-  justify-content: space-around;
-  align-items: center;
+  grid-area: footer;
+  background-color: var(--color-primario);
+  color: var(--color-quintario);
   padding: var(--padding);
-  background-color: var(--color-footer);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.footer__copyright {
+  color: var(--color-quintario);
 }
 
 .footer__list {
   display: flex;
-  gap: var(--espaciado-medio);
+  gap: var(--espaciado-pequeno);
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .footer__link {
-  color: var(--color-cuaternario);
+  color: var(--color-quintario);
   font-size: var(--font-size);
   text-decoration: none;
+}
+
+.footer__link:hover {
+  color: var(--color-secundario);
 }

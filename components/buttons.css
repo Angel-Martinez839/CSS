@@ -1,26 +1,18 @@
 .btn {
   display: inline-block;
-  text-align: center;
+  padding: var(--padding);
+  border-radius: var(--radio-borde);
   text-decoration: none;
-  padding: 10px 16px;
-  border-radius: 4px;
+  text-align: center;
   font-weight: 700;
-  
 }
-
 
 .btn--primary {
-    background-color: #2563eb;
-  color: white;
-  padding: 10px 18px;
-  border: none;
-  border-radius: 6px;
-  cursor: pointer;
-  transition: background-color 0.25s ease, transform 0.25s ease;
+  background-color: var(--color-secundario);
+  color: var(--color-quintario);
 }
 
-
 .btn--primary:hover {
-  background-color: #1d4ed8;
-  transform: translateY(-2px);
+  background-color: var(--color-terciario);
+  color: var(--color-quintario);
 }

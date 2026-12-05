@@ -1,35 +1,21 @@
 @import url('https://googleapis.com');
-
 @import url('layout/global.css');
 @import url('layout/header.css');
 @import url('layout/aside.css');
 @import url('layout/footer.css');
-
-@import url('components/tarjetas.css');
 @import url('components/buttons.css');
+@import url('components/tarjetas.css');
 
 :root {
-  --color-primario: rgb(85, 197, 228);
-  --color-secundario: rgb(4, 114, 19);
-  --color-terciario: rgb(32, 15, 216);
-  --color-cuaternario: rgb(9, 3, 3);
-  --color-quintario: rgb(223, 212, 156);
-  --color-footer: rgb(108, 224, 180);
-
+  --color-primario: #1e293b;
+  --color-secundario: #10b981;
+  --color-terciario: #334155;
+  --color-cuaternario: #0f172a;
+  --color-quintario: #f8fafc;
   --font-size: 30px;
+  --font-size-base: 15px;
   --padding: 17px;
-  --espaciado-medio: 16px;
-  --espaciado-grande: 32px;
-}
-
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
-body {
-  font-family: "Redaction 50", serif;
-  font-size: 15px;
-  color: var(--color-cuaternario);
+  --espaciado-grande: 1.5rem;
+  --espaciado-pequeno: 1rem;
+  --radio-borde: 8px;
 }

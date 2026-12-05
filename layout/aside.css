@@ -1,21 +1,33 @@
 .aside {
-  display: flex;
-  flex-direction: column;
-  gap: var(--espaciado-grande);
-  width: 240px;
+  grid-area: sidebar;
+  background-color: var(--color-terciario);
   padding: var(--padding);
-  background-color: var(--color-quintario);
+}
+.aside {
+  grid-area: sidebar;
+  background-color: var(--color-terciario);
+  color: var(--color-quintario);
+  padding: var(--padding);
+}
+
+.aside__title {
+  color: var(--color-quintario);
 }
 
 .aside__list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
   display: flex;
   flex-direction: column;
-  gap: var(--espaciado-medio);
-  list-style: none;
-  margin-top: var(--espaciado-medio);
+  gap: var(--espaciado-pequeno);
 }
 
 .aside__link {
+  color: var(--color-quintario);
   text-decoration: none;
-  color: var(--color-cuaternario);
+}
+
+.aside__link:hover {
+  color: var(--color-secundario);
 }

@@ -1,18 +1,31 @@
 .header {
+  grid-area: header;
+  background-color: var(--color-primario);
+  color: var(--color-quintario);
+  padding: var(--padding);
   display: flex;
   justify-content: space-between;
   align-items: center;
-  padding: var(--padding);
-  background-color: var(--color-primario);
+}
+
+.header__logo {
+  color: var(--color-quintario);
+  margin: 0;
 }
 
 .nav__list {
   display: flex;
-  gap: var(--espaciado-medio);
+  gap: var(--espaciado-pequeno);
   list-style: none;
+  margin: 0;
+  padding: 0;
 }
 
 .nav__link {
+  color: var(--color-quintario);
   text-decoration: none;
-  color: var(--color-cuaternario);
+}
+
+.nav__link:hover {
+  color: var(--color-secundario);
 }

@@ -1,19 +1,34 @@
-.app-layout {
-  display: flex;
-  flex-direction: column;
+body.app-layout {
+  display: grid;
   min-height: 100vh;
-}
-
-.main-wrapper {
-  display: flex;
-  flex: 1;
+  margin: 0;
+  font-family: "Redaction 50", serif;
+  background-color: var(--color-quintario);
+  color: var(--color-cuaternario);
+  font-size: var(--font-size-base);
+  font-weight: 400;
+  font-style: normal;
+  grid-template-areas:
+    "header  header"
+    "sidebar contenido"
+    "footer  footer";
+  grid-template-rows: auto 1fr auto;
+  grid-template-columns: 250px 1fr;
+  gap: var(--espaciado-grande);
 }
 
 .main {
-  flex: 1;
-  padding: var(--espaciado-grande);
+  grid-area: contenido;
+  padding: 0 var(--padding);
+  color: var(--color-cuaternario);
 }
 
 .main__intro {
-  margin-bottom: var(--espaciado-grande);
+  color: var(--color-terciario);
+}
+
+.catalog {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: var(--espaciado-grande);
 }
